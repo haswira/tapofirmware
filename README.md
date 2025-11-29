@@ -23,7 +23,11 @@ Proses ini biasanya digunakan oleh peranti Tapo (terutama kamera) yang menyokong
 
 This process is typically used by Tapo devices (especially cameras) that support firmware updates via microSD card.
 
-To download one just put the at the start of link - https://download.tplinkcloud.com/(paste the link provided on the firmware_list.txt on this git)
+To download one just put the at the start of link - https://download.tplinkcloud.com/ (paste the link provided on the firmware_list.txt on this git, start with firmware.)
+so final link will be https://download.tplinkcloud.com/firmware/Tapo_C560WSv1.bin (example)
+
+⚠️ IMPORTANT WARNING: Manually updating or downgrading firmware is a risky process. Proceed with extreme caution and AT YOUR OWN RISK. We are not responsible for any damage to your device. ⚠️
+⚠️ CHECK THE CORRECT FIRMWARE FOR YOUR DEVICE, MAKE SURE THE VERSION IS CORRECT. AGAIN WE ARE NOT RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE ⚠️
 
 (This process may different depend on model/cctv/device)
 Create a FAT partition (Label it "SD Card")
@@ -45,3 +49,5 @@ Remove the SD
 Plug it again
 
 If the update is successful, you may remove the SD card and delete the root folder if you wish.
+
+LIST UPDATED : 29 NOV 2025
